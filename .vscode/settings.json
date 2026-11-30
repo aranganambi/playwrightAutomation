@@ -1,5 +1,6 @@
 {
     "chat.disableAIFeatures": false,
     "editor.formatOnSave": true,
-    "chat.agent.sandbox.enabled": "on"
+    "chat.agent.sandbox.enabled": "on",
+    "editor.suggest.selectionMode": "never"
 }
